@@ -1,0 +1,20 @@
+[project]
+name = "signals"
+version = "0.1.0"
+description = "Señal con ruido y suavizado"
+readme = "README.md"
+authors = [
+    { name = "Willy Pregliasco", email = "willy.pregliasco@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.4.6",
+]
+
+[project.scripts]
+signals = "signals.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
