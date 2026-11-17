@@ -1,0 +1,9 @@
+filters:
+  and:
+    - file.tags.contains("Project")
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - users
