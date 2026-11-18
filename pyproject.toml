@@ -28,5 +28,4 @@ build-backend = "uv_build"
 [tool.uv.workspace]
 members = [
     "sandbox",
-    "Clases/Clase10",
 ]
