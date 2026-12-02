@@ -1,3 +1,4 @@
+![[WhatsApp Image 2026-11-26 at 11.47.02.jpeg]]
 
 | N.º | Proyecto / Repositorio                                  | Usuario           | Nombre completo       | Admin | Maintain |
 |:---:| ------------------------------------------------------- | ----------------- | --------------------- |:-----:|:--------:|
